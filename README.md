@@ -31,7 +31,7 @@ This project predicts the risk of forest fires using environmental and weather d
 
 - requests
 # Installation
-git clone https://github.com/your-username/forest-fire-prediction.git
+git clone https://github.com/Tejasvi-Paheriya26/Capstone-Forest-Fire-Prediction-Model.git
 cd forest-fire-prediction
 pip install -r requirements.txt
 
